@@ -1,0 +1,31 @@
+{
+  "id": "vikings.static.catalog",
+  "version": "1.0.0",
+  "name": "Vikings Repo (Catálogo Estático)",
+  "description": "Catálogo estático dos addons do repositório Vikings convertido para Stremio. (Somente lista, não contém streams)",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "other"
+  ],
+  "catalogs": [
+    {
+      "type": "other",
+      "id": "vikings-addons",
+      "name": "Vikings Addons"
+    }
+  ],
+  "extra": {
+    "staticCatalog": [
+      {
+        "id": "vikings:vkkodi.repo",
+        "type": "other",
+        "name": "[B][COLOR yellow]Vikings[COLOR white] - [COLOR orange]Repositorio Oficial! A Casa dos Melhores Add-ons BR[/B][/COLOR]",
+        "poster": "https://avatars.githubusercontent.com/u/68917469?s=200&v=4",
+        "description": "[B][COLOR orange]Repositório Vikings, SEM BANIMENTO! SEM SCRIPT MALICIOSO!! PURO, LIMPO E SIMPLES!!![/COLOR][/B]\n\n[B][COLOR red]Repositório oficial Vikings Build - Proibido reprodução total ou parcial sem prévia autorização[/COLOR][/B]\n\n[B][COLOR white]Addons deste repositório é de uso gratuito!![/COLOR][/B]\n\n[B][COLOR firebrick]Proibido a venda dos add-ons contidos neste repositório[/COLOR][/B]\nVersão: 1.0 | Autor: TEAM[COLOR gold][COLOR white][/COLOR] Vikings [/COLOR][COLOR white]|[/COLOR] TEAM [COLOR aquamarine]ONE[/COLOR][COLOR white]PLAY[/COLOR]"
+      }
+    ]
+  }
+}
